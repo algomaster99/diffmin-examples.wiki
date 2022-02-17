@@ -7,3 +7,7 @@ https://github.com/TeamNewPipe/NewPipe/pull/2771/files?diff=unified&w=1#diff-7a1
 #### Breaks in declaration
 
 https://github.com/all-of-us/workbench/pull/2955/files#diff-aa135f6acb7b4c95e03b3dad1909aff95320c5ca536f9d2113818b49c5709b39L56-R63
+
+#### For-loop iterator
+
+https://github.com/all-of-us/workbench/pull/2955/files#diff-aa135f6acb7b4c95e03b3dad1909aff95320c5ca536f9d2113818b49c5709b39R116
