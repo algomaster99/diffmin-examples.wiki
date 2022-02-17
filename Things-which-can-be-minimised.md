@@ -15,3 +15,9 @@ https://github.com/all-of-us/workbench/pull/2955/files#diff-aa135f6acb7b4c95e03b
 #### Breaks in docstrings
 
 https://github.com/CCBlueX/LiquidBounce/pull/8/files#diff-b194fd4710acac9341748d97da84c5dd98bd50da7eaf15f6baaa6e65fc6c99e3R34
+
+### Order swap
+
+#### Docstrings
+
+https://github.com/CCBlueX/LiquidBounce/pull/8/files#diff-b194fd4710acac9341748d97da84c5dd98bd50da7eaf15f6baaa6e65fc6c99e3L30-R37
