@@ -16,6 +16,10 @@ https://github.com/all-of-us/workbench/pull/2955/files#diff-aa135f6acb7b4c95e03b
 
 https://github.com/CCBlueX/LiquidBounce/pull/8/files#diff-b194fd4710acac9341748d97da84c5dd98bd50da7eaf15f6baaa6e65fc6c99e3R34
 
+#### Annotation is moved to a separate line
+
+https://github.com/CCBlueX/LiquidBounce/pull/8/files#diff-b194fd4710acac9341748d97da84c5dd98bd50da7eaf15f6baaa6e65fc6c99e3L167-R174
+
 ### Order swap
 
 #### Docstrings
