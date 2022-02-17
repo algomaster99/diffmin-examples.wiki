@@ -1,3 +1,9 @@
 ### Newlines
 
 https://github.com/TeamNewPipe/NewPipe/pull/2771/files?diff=unified&w=1#diff-7a10d4f22d171ff412c4fd220a9c6eeffe68ba93c4a88fe9b8088c3017795c85R100
+
+### Linebreaks
+
+#### Breaks in declaration
+
+https://github.com/all-of-us/workbench/pull/2955/files#diff-aa135f6acb7b4c95e03b3dad1909aff95320c5ca536f9d2113818b49c5709b39L56-R63
