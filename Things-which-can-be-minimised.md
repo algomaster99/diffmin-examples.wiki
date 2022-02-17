@@ -27,3 +27,7 @@ https://github.com/CCBlueX/LiquidBounce/pull/8/files#diff-b194fd4710acac9341748d
 #### Docstrings
 
 https://github.com/CCBlueX/LiquidBounce/pull/8/files#diff-b194fd4710acac9341748d97da84c5dd98bd50da7eaf15f6baaa6e65fc6c99e3L30-R37
+
+### Content is same
+
+https://github.com/KrzysiekJodlowski/OX/pull/3/files#diff-3ba6170e97d8f8a032ab675c33e4d26315bb8a224f83685770f84bcd5363a377L49-R34
